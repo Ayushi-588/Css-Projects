@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+.image-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.image-row img {
+    width: 200px;
+    height: 150px;
+    border-radius: 10px;
+    transition: transform 0.5s ease;
+    cursor: pointer;
+}
+
+.image-row img:hover {
+    transform: rotate(15deg);
+}
+
+.scale-row img:hover {
+    transform: scale(1.2);
+}
